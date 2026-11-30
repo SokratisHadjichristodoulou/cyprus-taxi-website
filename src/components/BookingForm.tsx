@@ -112,6 +112,9 @@ interface FormLabels {
   money: (p: number) => string;
   bookFor: (p: number) => string;
   getQuote: string;
+  requestQuote: string;
+  priceHint: string;
+  noPriceHint: string;
   footer: string;
   required: string;
 }
@@ -133,7 +136,10 @@ const LABELS: Record<Locale, FormLabels> = {
     money: (p) => `€${p}`,
     bookFor: (p) => `Book for €${p}`,
     getQuote: "Get Instant Quote",
-    footer: "Free cancellation · No credit card required · Reply within minutes",
+    requestQuote: "Request a Quote",
+    priceHint: "Choose a drop-off location to see your fixed price.",
+    noPriceHint: "We will confirm the price for this route on WhatsApp.",
+    footer: "Free cancellation · No credit card required · Book on WhatsApp",
     required: "Please complete all required fields.",
   },
   el: {
@@ -152,7 +158,10 @@ const LABELS: Record<Locale, FormLabels> = {
     money: (p) => `€${p}`,
     bookFor: (p) => `Κράτηση για €${p}`,
     getQuote: "Άμεση Προσφορά",
-    footer: "Δωρεάν ακύρωση · Χωρίς πιστωτική κάρτα · Απάντηση σε λίγα λεπτά",
+    requestQuote: "Ζητήστε Προσφορά",
+    priceHint: "Επιλέξτε σημείο άφιξης για να δείτε τη σταθερή σας τιμή.",
+    noPriceHint: "Θα επιβεβαιώσουμε την τιμή για αυτή τη διαδρομή στο WhatsApp.",
+    footer: "Δωρεάν ακύρωση · Χωρίς πιστωτική κάρτα · Κράτηση μέσω WhatsApp",
     required: "Παρακαλώ συμπληρώστε όλα τα απαραίτητα πεδία.",
   },
   ru: {
@@ -171,7 +180,10 @@ const LABELS: Record<Locale, FormLabels> = {
     money: (p) => `€${p}`,
     bookFor: (p) => `Заказать за €${p}`,
     getQuote: "Рассчитать стоимость",
-    footer: "Бесплатная отмена · Без кредитной карты · Ответ за несколько минут",
+    requestQuote: "Запросить стоимость",
+    priceHint: "Выберите место назначения, чтобы увидеть фиксированную цену.",
+    noPriceHint: "Цену на этот маршрут мы подтвердим в WhatsApp.",
+    footer: "Бесплатная отмена · Без кредитной карты · Бронирование через WhatsApp",
     required: "Пожалуйста, заполните все обязательные поля.",
   },
   de: {
@@ -190,7 +202,10 @@ const LABELS: Record<Locale, FormLabels> = {
     money: (p) => `${p} €`,
     bookFor: (p) => `Für ${p} € buchen`,
     getQuote: "Sofort-Angebot erhalten",
-    footer: "Kostenlose Stornierung · Keine Kreditkarte nötig · Antwort in wenigen Minuten",
+    requestQuote: "Angebot anfragen",
+    priceHint: "Wählen Sie einen Zielort, um Ihren Festpreis zu sehen.",
+    noPriceHint: "Den Preis für diese Strecke bestätigen wir per WhatsApp.",
+    footer: "Kostenlose Stornierung · Keine Kreditkarte nötig · Buchung per WhatsApp",
     required: "Bitte füllen Sie alle Pflichtfelder aus.",
   },
 };
@@ -231,7 +246,8 @@ export function BookingForm({ variant = "hero", defaultPickup = "", defaultDropo
     const englishLabel = idx >= 0 ? passengerOptionsEn[idx] : passengers;
     const vehicle = passengerLabelToVehicle(englishLabel);
     const price = resolvePrice(pickup, dropoff, vehicle);
-    if (price == null) return null;
+    // 0 in pricing.ts means "not offered", so it gets no on-screen quote either.
+    if (!price) return null;
     return { price, vehicle };
   }, [pickup, dropoff, passengers, passengerOptions]);
 
@@ -333,6 +349,12 @@ export function BookingForm({ variant = "hero", defaultPickup = "", defaultDropo
         <p className="mt-3 text-sm font-medium text-destructive">{error}</p>
       )}
 
+      {!quote && (
+        <p className="mt-5 rounded-xl border border-navy/15 bg-secondary/40 px-4 py-3 text-sm text-muted-foreground">
+          {dropoff ? L.noPriceHint : L.priceHint}
+        </p>
+      )}
+
       {quote && (
         <div className="mt-5 flex items-center justify-between rounded-xl border border-navy/15 bg-secondary/40 px-4 py-3">
           <div>
@@ -347,7 +369,13 @@ export function BookingForm({ variant = "hero", defaultPickup = "", defaultDropo
         type="submit"
         className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-navy px-6 py-4 text-sm font-semibold text-[color:var(--navy-foreground)] shadow-elegant transition-all hover:scale-[1.01] hover:shadow-glow"
       >
-        {submitted ? L.sending : quote ? L.bookFor(quote.price) : L.getQuote}
+        {submitted
+          ? L.sending
+          : quote
+            ? L.bookFor(quote.price)
+            : dropoff
+              ? L.requestQuote
+              : L.getQuote}
         <ArrowRight className="h-4 w-4" />
       </button>
 
