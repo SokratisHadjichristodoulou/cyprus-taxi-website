@@ -27,7 +27,7 @@ export function MobileBookingBar() {
           href="https://wa.me/35796626844"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-1 items-center justify-center gap-2 rounded-full border border-border bg-background px-4 py-3 text-sm font-semibold text-[#128C7E]"
+          className="flex flex-1 items-center justify-center gap-2 rounded-full border border-border bg-background px-4 py-3 text-sm font-semibold text-[#075E54]"
         >
           <MessageCircle className="h-4 w-4" /> WhatsApp
         </a>

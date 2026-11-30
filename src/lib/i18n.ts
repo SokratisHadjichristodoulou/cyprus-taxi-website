@@ -106,6 +106,7 @@ type TranslationKey =
   | "footer.serving"
   | "footer.rights"
   | "footer.licensed"
+  | "footer.cookieSettings"
   | "header.premiumTransfers"
   | "form.pickupLocation"
   | "form.dropoffLocation"
@@ -196,7 +197,7 @@ const translations: Record<TranslationKey, Record<Locale, string>> = {
     de: "Buchen Sie Ihren Flughafentransfer auf Zypern",
   },
   "cta.bookSubcopy": {
-    en: "Taxicyprus24 combines fixed-price Cyprus airport transfers, free cancellation, professional English-speaking drivers, and reliable meet & greet service on every booking. Whether you need a taxi from Larnaca Airport, Paphos Airport, Limassol, or anywhere in Cyprus, we guarantee comfortable private transfers with no hidden fees, no surge pricing, and 24/7 customer support — every time.",
+    en: "Taxicyprus24 combines fixed-price Cyprus airport transfers, free cancellation, professional English-speaking drivers, and reliable meet & greet service on every booking. Whether you need a taxi from Larnaca Airport, Paphos Airport, Limassol, or anywhere in Cyprus, we guarantee comfortable private transfers with no hidden fees, no surge pricing, and 24/7 customer support, every time.",
     el: "Η Taxicyprus24 προσφέρει μεταφορές από αεροδρόμια της Κύπρου με σταθερή τιμή, δωρεάν ακύρωση, επαγγελματίες αγγλόφωνους οδηγούς και υπηρεσία υποδοχής σε κάθε κράτηση. Είτε χρειάζεστε ταξί από το αεροδρόμιο Λάρνακας, το αεροδρόμιο Πάφου, τη Λεμεσό ή οπουδήποτε στην Κύπρο, εγγυόμαστε άνετες ιδιωτικές μεταφορές χωρίς κρυφές χρεώσεις, χωρίς υπερτιμολόγηση και με υποστήριξη 24/7 — κάθε φορά.",
     ru: "Taxicyprus24 предлагает трансферы из аэропортов Кипра по фиксированным ценам, бесплатную отмену, профессиональных англоговорящих водителей и надёжную услугу встречи в аэропорту при каждом бронировании. Нужен ли вам трансфер из аэропорта Ларнаки, Пафоса, Лимассола или в любую точку Кипра — мы гарантируем комфортные частные поездки без скрытых платежей, без повышения тарифов и круглосуточную поддержку — каждый раз.",
     de: "Taxicyprus24 bietet Flughafentransfers auf Zypern zum Festpreis, kostenlose Stornierung, professionelle englischsprachige Fahrer und einen zuverlässigen Meet & Greet bei jeder Buchung. Ob Sie ein Taxi vom Flughafen Larnaka, vom Flughafen Paphos, aus Limassol oder von einem anderen Ort auf Zypern brauchen – wir garantieren komfortable Privattransfers ohne versteckte Kosten, ohne Preisaufschläge und mit Kundenservice rund um die Uhr.",
@@ -242,6 +243,12 @@ const translations: Record<TranslationKey, Record<Locale, string>> = {
     el: "Αδειοδοτημένος πάροχος μεταφορών · Κύπρος",
     ru: "Лицензированный перевозчик · Кипр",
     de: "Lizenziertes Transportunternehmen · Zypern",
+  },
+  "footer.cookieSettings": {
+    en: "Cookie settings",
+    el: "Ρυθμίσεις cookies",
+    ru: "Настройки cookie",
+    de: "Cookie-Einstellungen",
   },
 
   // Header

@@ -36,7 +36,7 @@ const localizedPaths = [
 // Date of the last significant content change, per path (applies to every locale of that path).
 // Only list pages whose content really changed — never stamp every URL with today's date.
 const lastModified: Record<string, string> = {
-  "/": "2026-11-13",
+  "/": "2026-11-30",
   "/about": "2026-11-13",
   "/cyprus-airport-transfers": "2026-11-13",
   "/larnaca-airport-to-ayia-napa": "2026-11-13",

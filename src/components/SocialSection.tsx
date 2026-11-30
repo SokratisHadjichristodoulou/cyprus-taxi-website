@@ -6,9 +6,6 @@ import {
   FACEBOOK_DISPLAY,
 } from "@/lib/social";
 
-const INSTAGRAM_ARIA = "Follow Taxi Cyprus 24 on Instagram";
-const FACEBOOK_ARIA = "Follow Taxi Cyprus 24 on Facebook";
-
 export function SocialSection() {
   return (
     <section className="container-tight py-20 md:py-28" aria-labelledby="social-heading">
@@ -50,7 +47,6 @@ export function SocialSection() {
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={INSTAGRAM_ARIA}
               className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#F58529] via-[#DD2A7B] to-[#8134AF] px-5 py-3 text-sm font-semibold text-white shadow-elegant transition-transform hover:scale-[1.03]"
             >
               <Instagram className="h-4 w-4" />
@@ -95,8 +91,7 @@ export function SocialSection() {
               href={FACEBOOK_URL}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={FACEBOOK_ARIA}
-              className="inline-flex items-center gap-2 rounded-full bg-[#1877F2] px-5 py-3 text-sm font-semibold text-white shadow-elegant transition-transform hover:scale-[1.03] hover:bg-[#166fe0]"
+              className="inline-flex items-center gap-2 rounded-full bg-[#166fe0] px-5 py-3 text-sm font-semibold text-white shadow-elegant transition-transform hover:scale-[1.03] hover:bg-[#1467d6]"
             >
               <Facebook className="h-4 w-4" />
               Follow on Facebook
