@@ -3,7 +3,7 @@ import type { FAQItem } from "@/components/FAQAccordion";
 export const sharedFAQs: FAQItem[] = [
   {
     q: "How much is a taxi from Larnaca Airport to Paphos?",
-    a: "A private fixed-price taxi from Larnaca Airport to Paphos costs from €140 in our standard sedan (up to 4 passengers) and from €180 in a 6-seater premium van. The price is fixed — no surge, no surprises, and includes meet & greet, flight tracking and free child seats.",
+    a: "A private fixed-price taxi from Larnaca Airport to Paphos costs from €140 in our standard sedan (up to 4 passengers) and from €180 in a 6-seater premium van. The price is fixed, with no surge and no surprises, and includes meet & greet, flight tracking and free child seats.",
   },
   {
     q: "How long does the airport transfer take?",
@@ -11,11 +11,11 @@ export const sharedFAQs: FAQItem[] = [
   },
   {
     q: "Are your prices fixed?",
-    a: "Yes — every taxi quote from Taxicyprus24 is a fixed total price with no hidden fees or surprise charges. Our Cyprus airport transfer prices include taxes, luggage assistance, free child seats, and meet & greet service at the airport. Whether you book a taxi from Larnaca Airport, Paphos Airport, or anywhere in Cyprus, you will always pay exactly the price you were quoted.",
+    a: "Yes, every taxi quote from Taxicyprus24 is a fixed total price with no hidden fees or surprise charges. Our Cyprus airport transfer prices include taxes, luggage assistance, free child seats, and meet & greet service at the airport. Whether you book a taxi from Larnaca Airport, Paphos Airport, or anywhere in Cyprus, you will always pay exactly the price you were quoted.",
   },
   {
     q: "Do you provide free child seats?",
-    a: "Yes — baby seats, child seats, and booster seats are provided completely free of charge with every Taxicyprus24 airport transfer. Simply tell us the number of children and their ages when booking your Cyprus taxi service, and we will ensure the correct child seats are ready for your journey. Our family-friendly taxi transfers from Larnaca Airport, Paphos Airport, Limassol, and across Cyprus are safe, comfortable, and available 24/7.",
+    a: "Yes, baby seats, child seats, and booster seats are provided completely free of charge with every Taxicyprus24 airport transfer. Simply tell us the number of children and their ages when booking your Cyprus taxi service, and we will ensure the correct child seats are ready for your journey. Our family-friendly taxi transfers from Larnaca Airport, Paphos Airport, Limassol, and across Cyprus are safe, comfortable, and available 24/7.",
   },
   {
     q: "Can I pay online or in cash?",
@@ -27,7 +27,7 @@ export const sharedFAQs: FAQItem[] = [
   },
   {
     q: "Is your service available 24/7?",
-    a: "Yes — Taxicyprus24 operates 24 hours a day, 7 days a week, including weekends and all public holidays. Whether you need a late-night taxi from Larnaca Airport, an early morning airport transfer to Paphos, or a private taxi anywhere in Cyprus, our reliable 24/7 taxi service is always available. Night-time arrivals are charged at the same fixed price with no extra fees or surge pricing.",
+    a: "Yes, Taxicyprus24 operates 24 hours a day, 7 days a week, including weekends and all public holidays. Whether you need a late-night taxi from Larnaca Airport, an early morning airport transfer to Paphos, or a private taxi anywhere in Cyprus, our reliable 24/7 taxi service is always available. Night-time arrivals are charged at the same fixed price with no extra fees or surge pricing.",
   },
   {
     q: "Are transfers private?",
