@@ -265,7 +265,7 @@ export function BookingForm({ variant = "hero", defaultPickup = "", defaultDropo
     >
       <div className="mb-5 flex items-center justify-between">
         <h3 className="font-display text-lg font-bold text-navy md:text-xl">{L.title}</h3>
-        <span className="hidden rounded-full bg-[color:var(--success)]/10 px-3 py-1 text-xs font-semibold text-[color:var(--success)] sm:inline">
+        <span className="hidden rounded-full bg-[color:var(--success)]/10 px-3 py-1 text-xs font-semibold text-[color:color-mix(in_oklab,var(--success)_65%,var(--navy))] sm:inline">
           {L.fixedPrice}
         </span>
       </div>
