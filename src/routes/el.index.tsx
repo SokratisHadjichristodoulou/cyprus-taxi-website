@@ -147,8 +147,7 @@ function HomePage() {
       {/* WHY CHOOSE US */}
       <section className="container-tight py-20 md:py-28">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Γιατί Taxi Cyprus 24</span>
-          <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+          <h2 className="font-display text-3xl font-bold text-navy md:text-5xl">
             Ο premium τρόπος να ταξιδέψετε στην Κύπρο
           </h2>
           <p className="mt-4 text-pretty text-base text-muted-foreground md:text-lg">
@@ -174,8 +173,7 @@ function HomePage() {
         <div className="container-tight">
           <div className="flex items-end justify-between gap-6">
             <div>
-              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Δημοφιλείς διαδρομές</span>
-              <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-4xl">
+              <h2 className="font-display text-3xl font-bold text-navy md:text-4xl">
                 Τιμές μεταφοράς από αεροδρόμιο Κύπρου
               </h2>
             </div>
@@ -219,8 +217,7 @@ function HomePage() {
       {/* DESTINATIONS */}
       <section className="container-tight py-20 md:py-28">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Προορισμοί</span>
-          <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+          <h2 className="font-display text-3xl font-bold text-navy md:text-5xl">
             Μεταφορές σε κάθε γωνιά της Κύπρου
           </h2>
         </div>
@@ -251,8 +248,7 @@ function HomePage() {
       <section className="bg-navy py-20 text-[color:var(--navy-foreground)] md:py-28">
         <div className="container-tight">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Ο στόλος μας</span>
-            <h2 className="mt-3 font-display text-3xl font-bold text-white md:text-5xl">
+            <h2 className="font-display text-3xl font-bold text-white md:text-5xl">
               Ταξιδέψτε με άνεση Mercedes-Benz
             </h2>
             <p className="mt-4 text-pretty text-base text-white/85 md:text-lg">
@@ -288,8 +284,7 @@ function HomePage() {
             <img src={meetGreetImg} alt="Υπηρεσία υποδοχής οδηγού στις αφίξεις του αεροδρομίου Κύπρου" loading="lazy" width={1280} height={896} className="h-full w-full object-cover" />
           </div>
           <div>
-            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Συμπεριλαμβάνεται υπηρεσία υποδοχής</span>
-            <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+            <h2 className="font-display text-3xl font-bold text-navy md:text-5xl">
               Ο οδηγός σας περιμένει στις αφίξεις
             </h2>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
@@ -326,8 +321,7 @@ function HomePage() {
               Τι λένε οι επιβάτες μας
             </h2>
             <p className="mt-4 text-sm text-muted-foreground md:text-base">
-              #6 από 94 Μεταφορές στην Πάφο στο TripAdvisor. Πραγματικές κριτικές από πραγματικούς
-              ταξιδιώτες.
+              Πραγματικές κριτικές από πραγματικούς ταξιδιώτες.
             </p>
           </div>
 
@@ -414,8 +408,7 @@ function HomePage() {
       <section className="container-tight py-20 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
           <div>
-            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Συχνές ερωτήσεις</span>
-            <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+            <h2 className="font-display text-3xl font-bold text-navy md:text-5xl">
               Συχνές ερωτήσεις
             </h2>
             <p className="mt-5 text-base text-muted-foreground">
