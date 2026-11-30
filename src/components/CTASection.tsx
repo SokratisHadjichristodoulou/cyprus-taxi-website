@@ -12,10 +12,7 @@ export function CTASection() {
         <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-gold/15 blur-3xl" />
         <div className="absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-white/5 blur-3xl" />
         <div className="relative">
-          <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">
-            {t("cta.readyWhenYouAre")}
-          </span>
-          <h2 className="mt-3 font-display text-3xl font-bold text-white md:text-5xl">
+          <h2 className="font-display text-3xl font-bold text-white md:text-5xl">
             {t("cta.bookHeadline")}
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base text-white/75 md:text-lg">

@@ -229,8 +229,7 @@ function HomePage() {
       {/* WHY CHOOSE US */}
       <section className="container-tight py-20 md:py-28">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Why Taxi Cyprus 24</span>
-          <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+          <h2 className="font-display text-3xl font-bold text-navy md:text-5xl">
             The premium way to travel in Cyprus
           </h2>
           <p className="mt-4 text-pretty text-base text-muted-foreground md:text-lg">
@@ -257,8 +256,7 @@ function HomePage() {
         <div className="container-tight">
           <div className="flex items-end justify-between gap-6">
             <div>
-              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Popular routes</span>
-              <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-4xl">
+              <h2 className="font-display text-3xl font-bold text-navy md:text-4xl">
                 Cyprus airport transfer prices
               </h2>
             </div>
@@ -302,8 +300,7 @@ function HomePage() {
 
       <section className="container-tight py-20 md:py-28">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Destinations</span>
-          <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+          <h2 className="font-display text-3xl font-bold text-navy md:text-5xl">
             Transfers to every corner of Cyprus
           </h2>
         </div>
@@ -334,8 +331,7 @@ function HomePage() {
       <section className="bg-navy py-20 text-[color:var(--navy-foreground)] md:py-28">
         <div className="container-tight">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Our fleet</span>
-            <h2 className="mt-3 font-display text-3xl font-bold text-white md:text-5xl">
+            <h2 className="font-display text-3xl font-bold text-white md:text-5xl">
               Travel in Mercedes-Benz comfort
             </h2>
             <p className="mt-4 text-pretty text-base text-white/85 md:text-lg">
@@ -372,8 +368,7 @@ function HomePage() {
             <img src={meetGreetImg} alt="Driver meet and greet at Cyprus airport arrivals" loading="lazy" width={1280} height={896} className="h-full w-full object-cover" />
           </div>
           <div>
-            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">Meet & greet included</span>
-            <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+            <h2 className="font-display text-3xl font-bold text-navy md:text-5xl">
               Your driver is waiting at arrivals
             </h2>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground md:text-lg">
@@ -412,8 +407,7 @@ function HomePage() {
               What our passengers say
             </h2>
             <p className="mt-4 text-sm text-muted-foreground md:text-base">
-              Ranked #6 of 94 Transportation in Paphos on TripAdvisor. Real reviews from real
-              travellers.
+              Real reviews from real travellers.
             </p>
           </div>
 
@@ -497,8 +491,7 @@ function HomePage() {
       <section className="container-tight py-20 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
           <div>
-            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">FAQ</span>
-            <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+            <h2 className="font-display text-3xl font-bold text-navy md:text-5xl">
               Frequently asked questions
             </h2>
             <p className="mt-5 text-base text-muted-foreground">
