@@ -192,6 +192,12 @@ function RootShell({ children }: { children: React.ReactNode }) {
     <html lang={getLocaleFromPath(pathname)}>
       <head>
         <HeadContent />
+        {/* Second Search Console owner (company Google account). Rendered here, not in head().meta,
+            because the router keeps only one meta tag per name and would drop the existing token. */}
+        <meta
+          name="google-site-verification"
+          content="Q4WMoX12ZXpLXqVm8NmWsAxhiOL8JdvoOpAwfRGFL2M"
+        />
         <CanonicalLink />
       </head>
       <body>
