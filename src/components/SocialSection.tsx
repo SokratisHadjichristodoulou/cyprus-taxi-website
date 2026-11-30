@@ -10,10 +10,7 @@ export function SocialSection() {
   return (
     <section className="container-tight py-20 md:py-28" aria-labelledby="social-heading">
       <div className="mx-auto max-w-2xl text-center">
-        <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-navy/60">
-          Stay connected
-        </span>
-        <h2 id="social-heading" className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
+        <h2 id="social-heading" className="font-display text-3xl font-bold text-navy md:text-5xl">
           Follow Taxi Cyprus 24 online
         </h2>
         <p className="mt-4 text-pretty text-base text-muted-foreground md:text-lg">
