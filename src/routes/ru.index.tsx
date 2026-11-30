@@ -112,29 +112,19 @@ function HomePage() {
               Частные трансферы из аэропортов Кипра
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
-              Ищете надёжное такси на Кипре? Taxicyprus24 предоставляет проверенные трансферы из аэропортов и услуги такси по фиксированной цене 24/7. Мы специализируемся на профессиональных услугах такси в Пафосе, трансферах из аэропорта Ларнаки и комфортной перевозке от двери до двери по всему Кипру, включая Лимассол, Корал-Бей, Пейю, Айя-Напу, Протарас, Никосию и близлежащие направления.
+              Трансферы из аэропортов по всему Кипру по фиксированной цене, круглосуточно.
             </p>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
-              Нужно ли вам такси рядом с Пафосом, частный трансфер из аэропорта Ларнаки или услуги представительского шофёра в любой точке Кипра — наши опытные водители гарантируют безопасное, пунктуальное и беззаботное путешествие. Taxicyprus24 доверяют туристы, семьи, бизнес-путешественники и постоянные гости, ищущие надёжные услуги Vladimir Taxi Cyprus, автомобили класса люкс, встречу в аэропорту, трансферы в соседние города и прозрачные цены без скрытых платежей.
-            </p>
+          </div>
 
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link to="/ru/contact" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-navy shadow-elegant transition-transform hover:scale-[1.02]">
-                Забронировать трансфер <ArrowRight className="h-4 w-4" />
-              </Link>
-              <a href="https://wa.me/35796626844" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/20">
-                Получить расчёт
-              </a>
-            </div>
-
-            <div className="mt-8 flex flex-wrap items-center gap-6 text-sm text-white/85">
+          <div className="animate-fade-up delay-200">
+            <BookingForm />
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-2xl border border-white/25 bg-white/10 px-4 py-3 text-sm text-white/90 backdrop-blur">
               <Link to="/ru/reviews" className="flex items-center gap-2 transition-opacity hover:opacity-80">
                 <div className="flex">
                   {[0,1,2,3,4].map((i) => <Star key={i} className="h-4 w-4 fill-gold text-gold" />)}
                 </div>
                 <span><strong className="font-semibold text-white">4.9</strong> · 120+ отзывов TripAdvisor</span>
               </Link>
-              <div className="hidden h-4 w-px bg-white/20 sm:block" />
               <Link
                 to="/ru/reviews"
                 className="flex items-center gap-2 transition-opacity hover:opacity-80"
@@ -146,18 +136,13 @@ function HomePage() {
                   в Google
                 </span>
               </Link>
-              <div className="hidden h-4 w-px bg-white/20 sm:block" />
               <div className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-gold" /> Лицензия и страховка</div>
             </div>
-          </div>
-
-          <div className="animate-fade-up delay-200">
-            <BookingForm />
           </div>
         </div>
       </section>
 
-      <TrustBar />
+      <TrustBar showRating={false} />
 
       {/* WHY CHOOSE US */}
       <section className="container-tight py-20 md:py-28">
@@ -322,11 +307,11 @@ function HomePage() {
               Отзывы на TripAdvisor и Google
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
-              4.9★ на TripAdvisor — 120+ отзывов
+              Что говорят наши пассажиры
             </h2>
             <p className="mt-4 text-sm text-muted-foreground md:text-base">
-              #6 из 94 транспортных компаний в Пафосе на TripAdvisor и {GOOGLE_REVIEW_STATS.rating}
-              /5 в Google. Настоящие отзывы реальных путешественников.
+              #6 из 94 транспортных компаний в Пафосе на TripAdvisor. Настоящие отзывы реальных
+              путешественников.
             </p>
           </div>
 

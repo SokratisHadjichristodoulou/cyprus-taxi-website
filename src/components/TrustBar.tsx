@@ -35,28 +35,37 @@ const LABELS: Record<
   },
 };
 
-export function TrustBar() {
+// showRating={false} is for pages that already show the TripAdvisor rating elsewhere (the home pages).
+export function TrustBar({ showRating = true }: { showRating?: boolean }) {
   const { locale } = useI18n();
   const labels = LABELS[locale];
 
   return (
     <div className="border-y border-border bg-secondary/40">
-      <div className="container-tight grid grid-cols-2 gap-y-6 py-7 text-center md:grid-cols-4">
+      <div
+        className={`container-tight grid grid-cols-2 gap-y-6 py-7 text-center ${
+          showRating
+            ? "md:grid-cols-4"
+            : "md:grid-cols-3 [&>*:first-child]:col-span-2 md:[&>*:first-child]:col-span-1"
+        }`}
+      >
         <Stat label={labels.happy} value={locale === "de" ? "5.000+" : "5,000+"} />
-        <Stat
-          label={labels.rating}
-          value={
-            <a
-              href="https://www.tripadvisor.com/Attraction_Review-g190384-d8567084-Reviews-Taxi_Cyprus_Paphos-Paphos_Paphos_District.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 transition-opacity hover:opacity-80"
-            >
-              4.9
-              <Star className="h-4 w-4 fill-gold text-gold" />
-            </a>
-          }
-        />
+        {showRating && (
+          <Stat
+            label={labels.rating}
+            value={
+              <a
+                href="https://www.tripadvisor.com/Attraction_Review-g190384-d8567084-Reviews-Taxi_Cyprus_Paphos-Paphos_Paphos_District.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 transition-opacity hover:opacity-80"
+              >
+                4.9
+                <Star className="h-4 w-4 fill-gold text-gold" />
+              </a>
+            }
+          />
+        )}
         <Stat label={labels.available} value="24 / 7" />
         <Stat label={labels.pricing} value={labels.fixed} />
       </div>
