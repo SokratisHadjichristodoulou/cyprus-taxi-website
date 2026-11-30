@@ -72,7 +72,8 @@ export const Route = createRootRoute({
       { name: "geo.position", content: "34.9003;33.6232" },
       { name: "ICBM", content: "34.9003, 33.6232" },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
-      { name: "google-site-verification", content: "PCl6CG_EryKUrEnK_3YT4TN-I_hC8SPub-xldlNHuzs" },
+      // Search Console ownership token of the company Google account. Do not remove: it keeps that account verified.
+      { name: "google-site-verification", content: "Q4WMoX12ZXpLXqVm8NmWsAxhiOL8JdvoOpAwfRGFL2M" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -192,12 +193,6 @@ function RootShell({ children }: { children: React.ReactNode }) {
     <html lang={getLocaleFromPath(pathname)}>
       <head>
         <HeadContent />
-        {/* Second Search Console owner (company Google account). Rendered here, not in head().meta,
-            because the router keeps only one meta tag per name and would drop the existing token. */}
-        <meta
-          name="google-site-verification"
-          content="Q4WMoX12ZXpLXqVm8NmWsAxhiOL8JdvoOpAwfRGFL2M"
-        />
         <CanonicalLink />
       </head>
       <body>
