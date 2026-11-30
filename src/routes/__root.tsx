@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { MobileBookingBar } from "@/components/MobileBookingBar";
+import { ConsentBanner } from "@/components/ConsentBanner";
 import { getLocaleFromPath, stripLocale, withLocale, translate, type Locale } from "@/lib/i18n";
 import { StructuredData } from "@/components/StructuredData";
 
@@ -91,15 +92,7 @@ export const Route = createRootRoute({
         href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap",
       },
     ],
-    scripts: [
-      {
-        src: "https://www.googletagmanager.com/gtag/js?id=G-N5DQPGXYEX",
-        async: true,
-      },
-      {
-        children: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-N5DQPGXYEX');gtag('config', 'AW-18120551333');`,
-      },
-    ],
+    // Google Analytics and Google Ads are loaded by src/lib/consent.ts, only after the visitor accepts cookies.
   }),
   shellComponent: RootShell,
   component: RootComponent,
@@ -214,6 +207,7 @@ function RootComponent() {
       <Footer />
       <WhatsAppButton />
       <MobileBookingBar />
+      <ConsentBanner />
     </div>
   );
 }

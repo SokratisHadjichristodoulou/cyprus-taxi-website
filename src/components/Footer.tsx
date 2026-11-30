@@ -3,6 +3,7 @@ import { Phone, Mail, MapPin, Instagram, Facebook } from "lucide-react";
 import logo from "@/assets/logo.png";
 import { useI18n, withLocale, type Locale } from "@/lib/i18n";
 import { INSTAGRAM_URL, FACEBOOK_URL } from "@/lib/social";
+import { CONSENT_OPEN_EVENT } from "@/lib/consent";
 
 export function Footer() {
   const { t, locale } = useI18n();
@@ -200,6 +201,13 @@ export function Footer() {
         <div className="container-tight flex flex-col items-center justify-between gap-3 py-6 text-xs text-white/80 md:flex-row">
           <div>© {new Date().getFullYear()} Taxi Cyprus 24. {t("footer.rights")}</div>
           <div>{t("footer.licensed")}</div>
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new Event(CONSENT_OPEN_EVENT))}
+            className="underline underline-offset-2 hover:text-gold"
+          >
+            {t("footer.cookieSettings")}
+          </button>
         </div>
       </div>
     </footer>
