@@ -106,6 +106,7 @@ type TranslationKey =
   | "footer.serving"
   | "footer.rights"
   | "footer.licensed"
+  | "footer.cookieSettings"
   | "header.premiumTransfers"
   | "form.pickupLocation"
   | "form.dropoffLocation"
@@ -242,6 +243,12 @@ const translations: Record<TranslationKey, Record<Locale, string>> = {
     el: "Αδειοδοτημένος πάροχος μεταφορών · Κύπρος",
     ru: "Лицензированный перевозчик · Кипр",
     de: "Lizenziertes Transportunternehmen · Zypern",
+  },
+  "footer.cookieSettings": {
+    en: "Cookie settings",
+    el: "Ρυθμίσεις cookies",
+    ru: "Настройки cookie",
+    de: "Cookie-Einstellungen",
   },
 
   // Header
