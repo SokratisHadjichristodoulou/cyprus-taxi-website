@@ -112,29 +112,19 @@ function HomePage() {
               Ιδιωτικές Μεταφορές από Αεροδρόμια Κύπρου
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
-              Ψάχνετε αξιόπιστο ταξί στην Κύπρο; Η Taxicyprus24 προσφέρει αξιόπιστες υπηρεσίες ταξί Κύπρου σταθερής τιμής και ιδιωτικές μεταφορές αεροδρομίου διαθέσιμες 24/7. Εξειδικευόμαστε σε επαγγελματικές υπηρεσίες ταξί Πάφου, μεταφορές από το αεροδρόμιο Λάρνακας και άνετη μεταφορά από πόρτα σε πόρτα σε όλη την Κύπρο, συμπεριλαμβανομένων Λεμεσού, Coral Bay, Πέγειας, Αγίας Νάπας, Πρωταρά, Λευκωσίας και κοντινών προορισμών.
+              Μεταφορές αεροδρομίου σε όλη την Κύπρο με σταθερή τιμή, διαθέσιμες 24/7.
             </p>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
-              Είτε χρειάζεστε ταξί κοντά στην Πάφο, ιδιωτική μεταφορά από το αεροδρόμιο Λάρνακας ή υπηρεσία executive chauffeur οπουδήποτε στην Κύπρο, οι έμπειροι οδηγοί μας εγγυώνται ασφαλή, ακριβή και χωρίς άγχος ταξίδια. Η Taxicyprus24 είναι η εμπιστοσύνη τουριστών, οικογενειών, επαγγελματιών και επισκεπτών που αναζητούν αξιόπιστες υπηρεσίες Vladimir Taxi Cyprus, πολυτελή οχήματα, υποδοχή στο αεροδρόμιο, μεταφορές σε κοντινές πόλεις και διαφανείς τιμές χωρίς κρυφές χρεώσεις.
-            </p>
+          </div>
 
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link to="/el/contact" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-navy shadow-elegant transition-transform hover:scale-[1.02]">
-                Κάντε Κράτηση <ArrowRight className="h-4 w-4" />
-              </Link>
-              <a href="https://wa.me/35796626844" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/20">
-                Άμεση Προσφορά
-              </a>
-            </div>
-
-            <div className="mt-8 flex flex-wrap items-center gap-6 text-sm text-white/85">
+          <div className="animate-fade-up delay-200">
+            <BookingForm />
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-2xl border border-white/25 bg-white/10 px-4 py-3 text-sm text-white/90 backdrop-blur">
               <Link to="/el/reviews" className="flex items-center gap-2 transition-opacity hover:opacity-80">
                 <div className="flex">
                   {[0,1,2,3,4].map((i) => <Star key={i} className="h-4 w-4 fill-gold text-gold" />)}
                 </div>
                 <span><strong className="font-semibold text-white">4.9</strong> · 120+ κριτικές TripAdvisor</span>
               </Link>
-              <div className="hidden h-4 w-px bg-white/20 sm:block" />
               <Link
                 to="/el/reviews"
                 className="flex items-center gap-2 transition-opacity hover:opacity-80"
@@ -146,18 +136,13 @@ function HomePage() {
                   στο Google
                 </span>
               </Link>
-              <div className="hidden h-4 w-px bg-white/20 sm:block" />
               <div className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-gold" /> Αδειούχοι & ασφαλισμένοι</div>
             </div>
-          </div>
-
-          <div className="animate-fade-up delay-200">
-            <BookingForm />
           </div>
         </div>
       </section>
 
-      <TrustBar />
+      <TrustBar showRating={false} />
 
       {/* WHY CHOOSE US */}
       <section className="container-tight py-20 md:py-28">
@@ -338,11 +323,11 @@ function HomePage() {
               Κριτικές TripAdvisor & Google
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
-              4.9★ στο TripAdvisor — 120+ κριτικές
+              Τι λένε οι επιβάτες μας
             </h2>
             <p className="mt-4 text-sm text-muted-foreground md:text-base">
-              #6 από 94 Μεταφορές στην Πάφο στο TripAdvisor και {GOOGLE_REVIEW_STATS.rating}/5 στο
-              Google. Πραγματικές κριτικές από πραγματικούς ταξιδιώτες.
+              #6 από 94 Μεταφορές στην Πάφο στο TripAdvisor. Πραγματικές κριτικές από πραγματικούς
+              ταξιδιώτες.
             </p>
           </div>
 

@@ -212,37 +212,13 @@ function HomePage() {
               Private Flughafentransfers auf Zypern
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
-              Sie suchen ein zuverlässiges Taxi auf Zypern – von oder nach Paphos? Taxicyprus24
-              bietet Taxifahrten und private Flughafentransfers zum Festpreis, rund um die Uhr. Wir
-              sind auf Transfers ab dem Flughafen Paphos und dem Flughafen Larnaka spezialisiert und
-              fahren Sie bequem von Tür zu Tür in ganz Zypern – nach Limassol, Coral Bay, Peyia,
-              Ayia Napa, Protaras, Nikosia und an viele weitere Ziele.
+              Flughafentransfers auf ganz Zypern zum Festpreis, rund um die Uhr.
             </p>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
-              Ob Taxi in Paphos, Privattransfer vom Flughafen Larnaka oder Chauffeurservice überall
-              auf Zypern: Unsere erfahrenen Fahrer sorgen für sichere, pünktliche und entspannte
-              Fahrten. Urlauber, Familien und Geschäftsreisende schätzen unseren Meet & Greet am
-              Flughafen, komfortable Fahrzeuge und transparente Preise ohne versteckte Kosten.
-            </p>
+          </div>
 
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link
-                to="/de/contact"
-                className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-navy shadow-elegant transition-transform hover:scale-[1.02]"
-              >
-                Transfer buchen <ArrowRight className="h-4 w-4" />
-              </Link>
-              <a
-                href="https://wa.me/35796626844"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/20"
-              >
-                Sofort-Angebot
-              </a>
-            </div>
-
-            <div className="mt-8 flex flex-wrap items-center gap-6 text-sm text-white/85">
+          <div className="animate-fade-up delay-200">
+            <BookingForm />
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-2xl border border-white/25 bg-white/10 px-4 py-3 text-sm text-white/90 backdrop-blur">
               <Link
                 to="/de/reviews"
                 className="flex items-center gap-2 transition-opacity hover:opacity-80"
@@ -257,7 +233,6 @@ function HomePage() {
                   TripAdvisor-Bewertungen
                 </span>
               </Link>
-              <div className="hidden h-4 w-px bg-white/20 sm:block" />
               <Link
                 to="/de/reviews"
                 className="flex items-center gap-2 transition-opacity hover:opacity-80"
@@ -269,20 +244,15 @@ function HomePage() {
                   auf Google
                 </span>
               </Link>
-              <div className="hidden h-4 w-px bg-white/20 sm:block" />
               <div className="flex items-center gap-2">
                 <ShieldCheck className="h-4 w-4 text-gold" /> Lizenziert & versichert
               </div>
             </div>
           </div>
-
-          <div className="animate-fade-up delay-200">
-            <BookingForm />
-          </div>
         </div>
       </section>
 
-      <TrustBar />
+      <TrustBar showRating={false} />
 
       {/* WHY CHOOSE US */}
       <section className="container-tight py-20 md:py-28">
@@ -531,11 +501,10 @@ function HomePage() {
               Bewertungen auf TripAdvisor & Google
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold text-navy md:text-5xl">
-              4,9★ auf TripAdvisor – über 120 Bewertungen
+              Das sagen unsere Fahrgäste
             </h2>
             <p className="mt-4 text-sm text-muted-foreground md:text-base">
-              Echte Bewertungen von Reisenden auf TripAdvisor und Google (
-              {GOOGLE_REVIEW_STATS.rating}/5), im englischen Original.
+              Echte Bewertungen von Reisenden auf TripAdvisor und Google, im englischen Original.
             </p>
           </div>
 
