@@ -5,25 +5,25 @@ import { CONSENT_OPEN_EVENT, loadAnalytics, readConsent, saveConsent } from "@/l
 const LABELS: Record<Locale, { region: string; text: string; accept: string; decline: string }> = {
   en: {
     region: "Cookie consent",
-    text: "We use cookies for analytics and to measure our ads. They are only set if you accept.",
+    text: "We use cookies for analytics. They are only set if you accept.",
     accept: "Accept",
     decline: "Decline",
   },
   el: {
     region: "Συγκατάθεση για cookies",
-    text: "Χρησιμοποιούμε cookies για στατιστικά και για τη μέτρηση των διαφημίσεών μας. Ενεργοποιούνται μόνο αν τα αποδεχτείτε.",
+    text: "Χρησιμοποιούμε cookies για στατιστικά. Ενεργοποιούνται μόνο αν τα αποδεχτείτε.",
     accept: "Αποδοχή",
     decline: "Απόρριψη",
   },
   ru: {
     region: "Согласие на cookie",
-    text: "Мы используем файлы cookie для аналитики и оценки рекламы. Они включаются только с вашего согласия.",
+    text: "Мы используем файлы cookie для аналитики. Они включаются только с вашего согласия.",
     accept: "Принять",
     decline: "Отклонить",
   },
   de: {
     region: "Cookie-Einwilligung",
-    text: "Wir verwenden Cookies für Statistik und zur Messung unserer Werbung. Sie werden nur gesetzt, wenn Sie zustimmen.",
+    text: "Wir verwenden Cookies für Statistik. Sie werden nur gesetzt, wenn Sie zustimmen.",
     accept: "Akzeptieren",
     decline: "Ablehnen",
   },
