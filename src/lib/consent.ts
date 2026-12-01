@@ -1,10 +1,9 @@
-// Cookie consent for Google Analytics and Google Ads.
+// Cookie consent for Google Analytics.
 // Nothing from Google is requested and no tracking cookie is set until the visitor accepts.
 // The choice is kept in localStorage (a functional preference, not a tracking cookie).
 
 const STORAGE_KEY = "tc24-consent";
 const GA_ID = "G-N5DQPGXYEX";
-const ADS_ID = "AW-18120551333";
 
 /** Dispatched on window to reopen the banner (the footer's "Cookie settings" button). */
 export const CONSENT_OPEN_EVENT = "tc24:open-consent";
@@ -40,15 +39,15 @@ export function loadAnalytics(): void {
     // eslint-disable-next-line prefer-rest-params
     window.dataLayer!.push(arguments);
   };
+  // The site runs no ads, so only analytics storage is granted.
   window.gtag("consent", "default", {
-    ad_storage: "granted",
-    ad_user_data: "granted",
-    ad_personalization: "granted",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
     analytics_storage: "granted",
   });
   window.gtag("js", new Date());
   window.gtag("config", GA_ID);
-  window.gtag("config", ADS_ID);
 
   const script = document.createElement("script");
   script.async = true;

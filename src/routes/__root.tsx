@@ -92,7 +92,7 @@ export const Route = createRootRoute({
         href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap",
       },
     ],
-    // Google Analytics and Google Ads are loaded by src/lib/consent.ts, only after the visitor accepts cookies.
+    // Google Analytics is loaded by src/lib/consent.ts, only after the visitor accepts cookies.
   }),
   shellComponent: RootShell,
   component: RootComponent,
