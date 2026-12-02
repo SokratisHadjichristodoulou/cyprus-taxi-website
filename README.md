@@ -472,17 +472,11 @@ cheap-looking design
 
 The final website should feel like a premium international airport transfer company and be optimized to rank highly on Google for Cyprus airport taxi searches.
 
-This project was built with [Lovable](https://lovable.dev).
+## Hosting
 
-**Live app**: https://cyprus-taxi.lovable.app
+The live site, https://taxicyprus24.com, runs on a Cloudflare Worker (`taxicyprus24`). Cloudflare Workers Builds builds and deploys every push to `main` automatically, usually within 2–3 minutes; there is no manual publish step. Other branches get preview builds only.
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9a1873d1-d46a-4e00-bc0e-1017901b4ecd).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+The project was first built with [Lovable](https://lovable.dev). The Lovable project still exists ([editor](https://lovable.dev/projects/9a1873d1-d46a-4e00-bc0e-1017901b4ecd), https://cyprus-taxi.lovable.app) but no longer serves the domain.
 
 ## Development
 
